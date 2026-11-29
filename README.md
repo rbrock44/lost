@@ -38,6 +38,7 @@ Screenshots:
 
 ## 🛠 Technologies
 
+- Language: `HTML`, `CSS`
 - Deployment: `GitHub Pages`
 
 ---
